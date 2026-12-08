@@ -43,4 +43,20 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Unauthorized access attempts
 - Anomalous user activity detection
 
+  <h2>Automation and SOAR</h2>
+- Automated alert enrichment
+- Incident notification workflows
+- Security response playbooks
+- Threat intelligence integration
+- Automated remediation actions
+
+<h2>MITRE ATT&CK Mapping</h2>
+- Initial Access
+- Execution
+- Persistence
+- Privilege Escalation
+- Defense Evasion
+- Discovery
+- Lateral Movement
+
 Ref 1: Network Diagram
