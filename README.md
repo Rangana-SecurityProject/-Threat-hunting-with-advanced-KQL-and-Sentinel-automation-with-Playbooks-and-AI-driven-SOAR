@@ -38,11 +38,10 @@ To build a cloud-native threat hunting and incident response platform using Micr
 <h2>Threat Hunting Scenarios</h2>
 
 <h3> Failed login detection</h3>
-- Brute-force attack identification
-- Privilege escalation monitoring
-- Suspicious PowerShell execution
-- Unauthorized access attempts
-- Anomalous user activity detection
+<h3> Brute-force attack identification</h3> 
+<h3> Privilege escalation monitoring</h3>
+<h3> Suspicious PowerShell execution</h3>
+<h3> Anomalous user activity detection</h3>
 
 <h2>Automation and SOAR</h2
                          
