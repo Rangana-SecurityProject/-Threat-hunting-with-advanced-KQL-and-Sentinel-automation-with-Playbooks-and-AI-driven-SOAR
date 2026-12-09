@@ -39,7 +39,7 @@ To build a cloud-native threat hunting and incident response platform using Micr
 
 <h3> Failed login detection</h3>
 <p>Each and every devices and services connected to a organization network generates logs. To determine from good to malicious, Analyst has to know the logs, how they looks, how to interpret and what malicious actions they indicate  </p>
-<p>It is common that a genuine user forgot passwords and try multiple time access to a resource. But for the security purpose we need to implement solutions to strengthen organization security posture. Such as:  
+<p>It is common that a genuine user forgot passwords and try multiple time access to a resource. But for the security purpose we need to implement solutions to strengthen organization security posture. Such as:  </p>
 - Multi-Factor Authentication (MFA)
 - Conditional Access Policies
 - Smart Lockout Protection
@@ -48,7 +48,7 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Automated SOAR Response Playbooks
 - Risk-Based Sign-In Monitoring
 - Incident Creation and Alert Triage
-</p>
+
 
 <h3> Brute-force attack identification</h3> 
 <h3> Privilege escalation monitoring</h3>
