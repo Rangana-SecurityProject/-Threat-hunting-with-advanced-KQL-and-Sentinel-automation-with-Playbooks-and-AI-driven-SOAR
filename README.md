@@ -51,7 +51,14 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Incident Creation and Alert Triage
 
 <p> When Windows failed logins attempts occurs device generates a log in Security events with a EVENT ID 4625. (success login 4626) we can simply filter out those failed attempts with the ID
+  
 <img width="1898" height="884" alt="image" src="https://github.com/user-attachments/assets/b9b856ae-837a-426e-b08d-0b68ebeed857" />
+
+To filter high volume failed logins by User, groups with necessary information and display the highest count first refer to the below KQL quarry image.
+
+<img width="1897" height="879" alt="image" src="https://github.com/user-attachments/assets/2fd6bcc9-d2e7-42df-b30b-e7e587a41632" />
+
+
 </p>
 
 
