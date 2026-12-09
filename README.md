@@ -26,7 +26,7 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Microsoft Defender XDR
 - Security Copilot Integration
 
-  <h2>Key Features</h2> 
+<h2>Key Features</h2> 
   
 - Real-time log ingestion
 - Advanced threat hunting
@@ -35,7 +35,8 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - AI-assisted investigations
 - Security alert generation
 
-  <h2>Threat Hunting Scenarios</h2>
+<h2>Threat Hunting Scenarios</h2>
+
 - Failed login detection
 - Brute-force attack identification
 - Privilege escalation monitoring
@@ -43,7 +44,8 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Unauthorized access attempts
 - Anomalous user activity detection
 
-  <h2>Automation and SOAR</h2>
+<h2>Automation and SOAR</h2
+                         
 - Automated alert enrichment
 - Incident notification workflows
 - Security response playbooks
@@ -51,6 +53,7 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Automated remediation actions
 
 <h2>MITRE ATT&CK Mapping</h2>
+
 - Initial Access
 - Execution
 - Persistence
@@ -59,4 +62,17 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Discovery
 - Lateral Movement
 
-Ref 1: Network Diagram
+<h2>Challenges and Lessons Learned</h2>
+
+- Custom log ingestion troubleshooting
+- KQL query optimization
+- Data normalization techniques
+- Alert tuning and noise reduction
+- Incident investigation workflows
+
+<h2>Future Enhancements</h2>
+- Machine learning-based detections
+- Additional data connectors
+- Advanced threat intelligence feeds
+- Automated containment actions
+- Enhanced Security Copilot integration
