@@ -38,6 +38,8 @@ To build a cloud-native threat hunting and incident response platform using Micr
 <h2>Threat Hunting Scenarios</h2>
 
 <h3> Failed login detection</h3>
+<p>Each and every devices and services connected to a organization generates logs. To determine from good to malicious, Analyst has to know the logs, how they looks, how to interpret and what malicious actions they indicate  </p>
+
 <h3> Brute-force attack identification</h3> 
 <h3> Privilege escalation monitoring</h3>
 <h3> Suspicious PowerShell execution</h3>
