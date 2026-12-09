@@ -1,4 +1,4 @@
-# -Threat-hunting-with-advanced-KQL-and-Sentinel-automation-with-Playbooks-and-AI-driven-SOAR
+<h1>Threat hunting with advanced KQL and Sentinel automation with Playbooks-and AI-driven SOAR</h1>
 
 <h2>Project Objective</h2>
 
