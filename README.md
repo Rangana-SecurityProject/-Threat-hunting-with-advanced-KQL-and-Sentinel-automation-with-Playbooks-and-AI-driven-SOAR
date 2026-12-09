@@ -50,7 +50,7 @@ To build a cloud-native threat hunting and incident response platform using Micr
 - Risk-Based Sign-In Monitoring
 - Incident Creation and Alert Triage
 
-<p> When Windows, failed login attempt occurs the device generates a log in Security events with a EVENT ID 4625. (success login 4626) we can simply filter out those failed attempts with the ID
+<p> When Windows, failed login attempt occurs the device generates a log in Security events with a EVENT ID 4625. (success login 4624) we can simply filter out those failed attempts with the ID
   
 <img width="1898" height="884" alt="image" src="https://github.com/user-attachments/assets/b9b856ae-837a-426e-b08d-0b68ebeed857" />
 
