@@ -37,7 +37,7 @@ To build a cloud-native threat hunting and incident response platform using Micr
 
 <h2>Threat Hunting Scenarios</h2>
 
-- Failed login detection
+<h3> Failed login detection</h3>
 - Brute-force attack identification
 - Privilege escalation monitoring
 - Suspicious PowerShell execution
