@@ -344,10 +344,6 @@ In this project, will build a complete incident notification Playbook that sends
 Go to Defender Portal > Sentinel > Configuration > Automation > Create Playbook
 If error occurs creates in Azure > Logic Apps > Select Playbook > Add Action
 
-<img width="1908" height="888" alt="image" src="https://github.com/user-attachments/assets/b5952715-8a69-4b63-a094-6275583f3e43" />
-
-
-
 Select O365 Outlook > send and Email V2
 
 
