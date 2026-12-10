@@ -4,6 +4,19 @@
 
 To build a cloud-native threat hunting and incident response platform using Microsoft Sentinel, advanced KQL, automation playbooks, and AI-driven SOAR techniques to detect, investigate, and respond to cybersecurity threats efficiently while demonstrating practical SOC analyst and security engineering skills.
 
+Create Automation Rule in Defender (Enhanced rules cannot trigger logic app playbooks)
+
+<img width="1913" height="891" alt="image" src="https://github.com/user-attachments/assets/a8ce05cc-f8f8-461a-8058-ea3f6a783fde" />
+
+<img width="1914" height="884" alt="image" src="https://github.com/user-attachments/assets/d1e26028-092f-4480-b2fd-2f88bb76d32f" />
+
+
+
+
+
+
+
+
 
 <h2>Skills Learned</h2>
 
