@@ -361,8 +361,14 @@ Finally adding comment to a incident action to write comment dirctly on to a Sen
 <img width="1913" height="888" alt="image" src="https://github.com/user-attachments/assets/6f610a32-3d18-405f-b973-f28fade5caf5" />
 
 
+Verify the playbook creation in Defender portal and create a automation rule. Before Creating a rule, need permission to invoke logic app playbook explicitly. Reliable way is grant the permission from Azure Portal.
+
+<img width="1909" height="882" alt="image" src="https://github.com/user-attachments/assets/348ad28d-22c4-4d1b-a7a0-6a510d142758" />
 
 
+To add role and permission. Azure portal > Resource group > IAM > Add Role Assignment > Microsoft Sentinel Automation Contributor > Member [Azure Security Insights]
+
+<img width="1903" height="884" alt="image" src="https://github.com/user-attachments/assets/86badef7-a3d0-43cc-828e-adcbe6220a1b" />
 
 
 <h2>MITRE ATT&CK Mapping</h2>
