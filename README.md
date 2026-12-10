@@ -355,6 +355,18 @@ Select O365 Outlook > send and Email V2
 <img width="1911" height="888" alt="image" src="https://github.com/user-attachments/assets/570d4a6a-17e7-4135-9d56-50986296cbcc" />
 
 
+After created the Logic-App and assigned necessary roles and permissions go to, App designer Blade add Triggers and Actions.
+
+<img width="1915" height="891" alt="image" src="https://github.com/user-attachments/assets/b878f421-b851-4f21-9715-c89e2338280d" />
+
+
+Finally adding comment to a incident action to write comment dirctly on to a Sentinel incident everytime the Playbook runs to create a permenant audit trail.
+
+<img width="1913" height="888" alt="image" src="https://github.com/user-attachments/assets/6f610a32-3d18-405f-b973-f28fade5caf5" />
+
+
+
+
 
 
 <h2>MITRE ATT&CK Mapping</h2>
