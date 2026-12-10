@@ -347,7 +347,8 @@ If error occurs creates in Azure > Logic Apps > Select Playbook > Add Action
 <img width="1908" height="888" alt="image" src="https://github.com/user-attachments/assets/b5952715-8a69-4b63-a094-6275583f3e43" />
 
 
-<img width="1914" height="890" alt="image" src="https://github.com/user-attachments/assets/5db8d014-72fa-406c-87de-e692715848df" />
+<img width="1920" height="893" alt="image" src="https://github.com/user-attachments/assets/8015a895-887e-4fee-a88c-d0e81444efbc" />
+
 
 Select O365 Outlook > send and Email V2
 
