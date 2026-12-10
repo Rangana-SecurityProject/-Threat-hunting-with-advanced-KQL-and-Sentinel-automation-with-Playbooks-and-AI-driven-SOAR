@@ -4,19 +4,6 @@
 
 To build a cloud-native threat hunting and incident response platform using Microsoft Sentinel, advanced KQL, automation playbooks, and AI-driven SOAR techniques to detect, investigate, and respond to cybersecurity threats efficiently while demonstrating practical SOC analyst and security engineering skills.
 
-Create Automation Rule in Defender (Enhanced rules cannot trigger logic app playbooks)
-
-<img width="1913" height="891" alt="image" src="https://github.com/user-attachments/assets/a8ce05cc-f8f8-461a-8058-ea3f6a783fde" />
-
-<img width="1914" height="884" alt="image" src="https://github.com/user-attachments/assets/d1e26028-092f-4480-b2fd-2f88bb76d32f" />
-
-
-
-
-
-
-
-
 
 <h2>Skills Learned</h2>
 
@@ -382,6 +369,18 @@ Verify the playbook creation in Defender portal and create a automation rule. Be
 To add role and permission. Azure portal > Resource group > IAM > Add Role Assignment > Microsoft Sentinel Automation Contributor > Member [Azure Security Insights]
 
 <img width="1903" height="884" alt="image" src="https://github.com/user-attachments/assets/86badef7-a3d0-43cc-828e-adcbe6220a1b" />
+
+Create Automation Rule in Defender (Enhanced rules cannot trigger logic app playbooks)
+
+<img width="1913" height="891" alt="image" src="https://github.com/user-attachments/assets/a8ce05cc-f8f8-461a-8058-ea3f6a783fde" />
+
+<img width="1914" height="884" alt="image" src="https://github.com/user-attachments/assets/d1e26028-092f-4480-b2fd-2f88bb76d32f" />
+
+To test the play book. Manually run the Playbook against a Incident.
+
+<img width="1905" height="882" alt="image" src="https://github.com/user-attachments/assets/febfb542-c5e3-418e-a3d3-3103c60d7f27" />
+
+
 
 
 <h2>MITRE ATT&CK Mapping</h2>
