@@ -380,6 +380,14 @@ To test the play book. Manually run the Playbook against a Incident.
 
 <img width="1905" height="882" alt="image" src="https://github.com/user-attachments/assets/febfb542-c5e3-418e-a3d3-3103c60d7f27" />
 
+Playbook triggered successfully. 
+
+<img width="1909" height="880" alt="image" src="https://github.com/user-attachments/assets/32a18d3a-7f9d-4782-b150-95b2906afb47" />
+
+
+<img width="946" height="829" alt="image" src="https://github.com/user-attachments/assets/1414c8b0-df70-4d21-bf7a-4bfde71e1b92" />
+
+
 
 
 
