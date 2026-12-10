@@ -347,12 +347,8 @@ If error occurs creates in Azure > Logic Apps > Select Playbook > Add Action
 <img width="1908" height="888" alt="image" src="https://github.com/user-attachments/assets/b5952715-8a69-4b63-a094-6275583f3e43" />
 
 
-<img width="1920" height="893" alt="image" src="https://github.com/user-attachments/assets/8015a895-887e-4fee-a88c-d0e81444efbc" />
-
 
 Select O365 Outlook > send and Email V2
-
-<img width="1911" height="888" alt="image" src="https://github.com/user-attachments/assets/570d4a6a-17e7-4135-9d56-50986296cbcc" />
 
 
 After created the Logic-App and assigned necessary roles and permissions go to, App designer Blade add Triggers and Actions.
