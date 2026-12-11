@@ -384,6 +384,16 @@ Playbook triggered successfully.
 <img width="946" height="829" alt="image" src="https://github.com/user-attachments/assets/1414c8b0-df70-4d21-bf7a-4bfde71e1b92" />
 
 
+<img width="1912" height="882" alt="image" src="https://github.com/user-attachments/assets/d85fa5f9-4de9-4001-b7b3-25e3c4331e6e" />
+
+The new update comes with the powerful feature which is natural language Playbook generator with the integration of Copilot.
+
+Defender > Sentinel > Configuration > Automation > Playbook > Create > Generated Playbook
+
+<img width="1907" height="885" alt="image" src="https://github.com/user-attachments/assets/f5aecea2-4a06-4ac4-add6-a0ae27f9c368" />
+
+
+<img width="1906" height="883" alt="image" src="https://github.com/user-attachments/assets/1ae75b60-eb93-4be2-8267-06220a8650da" />
 
 
 
