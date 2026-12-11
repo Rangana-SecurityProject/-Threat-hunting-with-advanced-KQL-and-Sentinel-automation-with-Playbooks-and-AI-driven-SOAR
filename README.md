@@ -395,6 +395,12 @@ Defender > Sentinel > Configuration > Automation > Playbook > Create > Generated
 
 <img width="1906" height="883" alt="image" src="https://github.com/user-attachments/assets/1ae75b60-eb93-4be2-8267-06220a8650da" />
 
+<img width="634" height="865" alt="image" src="https://github.com/user-attachments/assets/ff7bfd43-b628-456d-9bc0-acd91197334c" />
+
+<img width="1910" height="852" alt="image" src="https://github.com/user-attachments/assets/f34ee5f4-4159-46bd-bea9-2e545a14ceb3" />
+
+
+
 
 
 <h2>MITRE ATT&CK Mapping</h2>
