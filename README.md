@@ -403,6 +403,9 @@ Defender > Sentinel > Configuration > Automation > Playbook > Create > Generated
 
 <h3>Security Copilot in action</h3>
 
+
+Need to provision one compute unite to use security copilot
+
 <p>Go to Azure > Sentinel > Search [Microsoft Security Copilot]</p>
 
 <img width="1918" height="884" alt="image" src="https://github.com/user-attachments/assets/d8e32fde-cae8-4d4f-88e2-c8f2aae85196" />
