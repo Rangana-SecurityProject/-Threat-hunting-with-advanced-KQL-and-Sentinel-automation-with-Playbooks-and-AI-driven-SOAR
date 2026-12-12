@@ -404,12 +404,19 @@ Defender > Sentinel > Configuration > Automation > Playbook > Create > Generated
 <h3>Security Copilot in action</h3>
 
 
-Need to provision one compute unite to use security copilot
+For the production environment Microsoft recommend minimum three SCUs to handle concurrent analyst sessions.
 
 <p>Go to Azure > Sentinel > Search [Microsoft Security Copilot]</p>
 
 <img width="1918" height="884" alt="image" src="https://github.com/user-attachments/assets/d8e32fde-cae8-4d4f-88e2-c8f2aae85196" />
 
+<h4>Objectives of implementing Copilot </h4>
+
+- Summarize and triage a complex multi-stage incident.
+- Generate KQL queries using natural language prompts.
+- Research threat actor and enrich incident indicators.
+- Build Microsoft Teams notification Playbook without logic apps.
+- Configure a Copilot promptbook which standardizes SOC triage workflow.
 
 
 
