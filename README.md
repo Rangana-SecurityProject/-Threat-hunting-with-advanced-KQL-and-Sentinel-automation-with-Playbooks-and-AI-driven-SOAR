@@ -399,6 +399,14 @@ Defender > Sentinel > Configuration > Automation > Playbook > Create > Generated
 
 <img width="1910" height="852" alt="image" src="https://github.com/user-attachments/assets/f34ee5f4-4159-46bd-bea9-2e545a14ceb3" />
 
+<p></p>
+
+<h3>Security Copilot in action</h3>
+
+<p>Go to Azure > Sentinel > Search [Microsoft Security Copilot]</p>
+
+<img width="1918" height="884" alt="image" src="https://github.com/user-attachments/assets/d8e32fde-cae8-4d4f-88e2-c8f2aae85196" />
+
 
 
 
