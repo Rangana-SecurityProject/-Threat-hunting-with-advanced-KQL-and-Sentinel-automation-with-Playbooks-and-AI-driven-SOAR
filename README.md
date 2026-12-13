@@ -485,15 +485,88 @@ Security Alert Triage Agent, is the renamed version for Phishing Triage Agent.
 
 <h2>Challenges and Lessons Learned</h2>
 
-- Custom log ingestion troubleshooting
-- KQL query optimization
-- Data normalization techniques
-- Alert tuning and noise reduction
-- Incident investigation workflows
 
-<h2>Future Enhancements</h2>
-- Machine learning-based detections
-- Additional data connectors
-- Advanced threat intelligence feeds
-- Automated containment actions
-- Enhanced Security Copilot integration
+
+<p>
+Building a cloud-native threat hunting and incident response platform in Microsoft Sentinel provided valuable hands-on experience across data ingestion, threat detection, automation, and AI-assisted security operations. Several technical challenges were encountered throughout the project, helping develop practical SOC analyst and security engineering skills.
+</p>
+
+<ul>
+    <li>
+        <strong>Custom Log Ingestion Troubleshooting</strong><br>
+        Configuring Data Collection Rules (DCRs), Data Collection Endpoints (DCEs), and custom log tables required careful validation of data formats, permissions, and ingestion settings. Troubleshooting these issues improved understanding of Sentinel's data onboarding process.
+    </li>
+    <li>
+        <strong>KQL Query Optimization</strong><br>
+        Developing advanced hunting queries initially produced excessive results and inefficient searches. Through the use of filtering, summarization, joins, variables, and time-based analysis, query performance and detection accuracy were improved.
+    </li>
+    <li>
+        <strong>Data Normalization and Log Interpretation</strong><br>
+        Security events originated from multiple sources including Windows Security Events, Sysmon logs, Entra ID sign-in logs, and custom datasets. Learning how different logs represent similar activities enhanced correlation and investigation capabilities.
+    </li>
+    <li>
+        <strong>Alert Tuning and Noise Reduction</strong><br>
+        Early detection logic generated false positives, particularly for failed logins and impossible travel scenarios. Analytics rules and thresholds were refined to better distinguish normal user behavior from suspicious activity.
+    </li>
+    <li>
+        <strong>Automation and Playbook Permissions</strong><br>
+        Integrating Logic Apps with Microsoft Sentinel required troubleshooting connector authentication, managed identities, RBAC permissions, and automation rule configurations. This provided practical experience with SOAR implementation and automated incident response.
+    </li>
+    <li>
+        <strong>Security Copilot Integration</strong><br>
+        Understanding Security Copilot licensing, capacity requirements, prompt engineering, and workflow integration highlighted both the opportunities and limitations of AI-assisted investigations within modern SOC operations.
+    </li>
+</ul>
+
+<h3>Key Lessons Learned</h3>
+
+<ul>
+    <li>Successful threat hunting depends on understanding both data sources and attacker behaviors.</li>
+    <li>Well-designed KQL queries significantly improve investigation efficiency.</li>
+    <li>Automation reduces analyst workload and accelerates incident response.</li>
+    <li>MITRE ATT&CK mapping helps translate technical detections into attacker techniques.</li>
+    <li>Threat intelligence and contextual enrichment improve detection quality and prioritization.</li>
+    <li>AI-driven security tools enhance analyst productivity but should complement, not replace, human validation and decision-making.</li>
+</ul>
+
+
+<h2 id="future-enhancements">Future Enhancements</h2>
+
+<p>
+While the project successfully demonstrates advanced threat hunting, incident response automation, and AI-assisted security operations, several enhancements can further improve detection accuracy, scalability, and operational efficiency.
+</p>
+
+<ul>
+    <li>
+        <strong>Machine Learning-Based Detections</strong><br>
+        Integrate behavioral analytics and machine learning models to identify anomalies, insider threats, and previously unknown attack patterns that may not be detected through traditional rule-based analytics.
+    </li>
+    <li>
+        <strong>Additional Data Connectors</strong><br>
+        Expand visibility by integrating additional Microsoft and third-party data sources, including Microsoft Defender for Endpoint, Microsoft Defender for Cloud Apps, Palo Alto Networks, Cisco devices, and cloud platform logs.
+    </li>
+    <li>
+        <strong>Enhanced Threat Intelligence Integration</strong><br>
+        Incorporate commercial and open-source threat intelligence feeds to automatically enrich incidents with Indicators of Compromise (IOCs), threat actor information, malware reputation, and attack campaign context.
+    </li>
+    <li>
+        <strong>Automated Containment and Remediation</strong><br>
+        Develop advanced SOAR playbooks capable of automatically disabling compromised accounts, isolating endpoints, blocking malicious IP addresses, and initiating remediation workflows with minimal analyst intervention.
+    </li>
+    <li>
+        <strong>Expanded Security Copilot Capabilities</strong><br>
+        Utilize Security Copilot Promptbooks, AI-driven investigation workflows, autonomous agents, and natural language analytics to further accelerate triage, incident investigation, and response activities.
+    </li>
+    <li>
+        <strong>MITRE ATT&CK Coverage Dashboard</strong><br>
+        Build a dedicated dashboard to visualize detection coverage across MITRE ATT&CK tactics and techniques, enabling continuous improvement of security monitoring capabilities.
+    </li>
+    <li>
+        <strong>User and Entity Behavior Analytics (UEBA)</strong><br>
+        Implement advanced baselining techniques to establish normal user activity patterns and automatically detect suspicious deviations that may indicate compromised accounts or insider threats.
+    </li>
+</ul>
+
+<p>
+These enhancements would further evolve the platform from a threat hunting and detection solution into a comprehensive, AI-assisted Security Operations Center (SOC) environment capable of supporting proactive threat detection, automated response, and continuous security improvement.
+</p>
