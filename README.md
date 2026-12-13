@@ -404,11 +404,14 @@ Defender > Sentinel > Configuration > Automation > Playbook > Create > Generated
 <h3>Security Copilot in action</h3>
 
 
-For the production environment Microsoft recommend minimum three SCUs to handle concurrent analyst sessions.
+For the production environment Microsoft recommend minimum three SCUs to handle concurrent analyst sessions. And Owner or Contributor privilege access.
 
 <p>Go to Azure > Sentinel > Search [Microsoft Security Copilot]</p>
 
 <img width="1918" height="884" alt="image" src="https://github.com/user-attachments/assets/d8e32fde-cae8-4d4f-88e2-c8f2aae85196" />
+
+<img width="1912" height="889" alt="image" src="https://github.com/user-attachments/assets/9494b235-e211-4b4b-a604-a96e5128cf4b" />
+
 
 <h4>Objectives of implementing Copilot </h4>
 
@@ -417,6 +420,55 @@ For the production environment Microsoft recommend minimum three SCUs to handle 
 - Research threat actor and enrich incident indicators.
 - Build Microsoft Teams notification Playbook without logic apps.
 - Configure a Copilot promptbook which standardizes SOC triage workflow.
+
+Security Copilot feature has been detected from Defender portal.
+
+<img width="1900" height="882" alt="image" src="https://github.com/user-attachments/assets/a0f46e4d-643a-40de-927d-477ff6d0bc5a" />
+
+<p></p>
+
+<img width="1916" height="883" alt="image" src="https://github.com/user-attachments/assets/3ae183e3-d9c2-4e79-893f-26431d4ee926" />
+
+
+Deep investigation with standalone security Copilot with multiple prompts in plain English.
+
+<img width="1528" height="882" alt="image" src="https://github.com/user-attachments/assets/9f6ad44a-1b7a-4ea1-8310-26c8c5eccfd9" />
+
+<img width="1908" height="883" alt="image" src="https://github.com/user-attachments/assets/472a0527-d350-4b3e-9eb9-b32edde331c8" />
+
+<h4>Creating SOC standard triage promptbook</h4>
+
+
+
+<img width="1910" height="889" alt="image" src="https://github.com/user-attachments/assets/7049bbd5-071e-4b09-9b96-c3bbd6ecd4a0" />
+
+<img width="1909" height="884" alt="image" src="https://github.com/user-attachments/assets/3196b9a8-676e-4b76-a9a3-4a1cf72bdea5" />
+
+<img width="1911" height="883" alt="image" src="https://github.com/user-attachments/assets/88f9afd1-edd8-4ab5-94d9-ae1eb0967273" />
+
+<img width="1916" height="887" alt="image" src="https://github.com/user-attachments/assets/13c49529-cd23-4e0c-80c0-6410a62e1556" />
+
+
+Select all four prompts and select create promptbook. **the prompts are differ from each scenarios to build a prompt book.
+
+<img width="1908" height="885" alt="image" src="https://github.com/user-attachments/assets/4a1407a2-acb2-4c2f-874b-83e093d22d41" />
+
+<img width="1908" height="885" alt="image" src="https://github.com/user-attachments/assets/4c75baff-00af-4333-92b8-842925fe00e4" />
+
+<img width="1914" height="909" alt="image" src="https://github.com/user-attachments/assets/e498b67b-8fc1-4114-ad6d-31fd0ee00305" />
+
+
+Copilot has pre built Microsoft and third party vendor agents which can setup in Defender portal for investigations.
+
+
+<img width="1916" height="882" alt="image" src="https://github.com/user-attachments/assets/f54c85ee-8b37-4353-a5c6-4efc164e5e83" />
+
+Security Alert Triage Agent, is the renamed version for Phishing Triage Agent.
+
+
+
+
+
 
 
 
