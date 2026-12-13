@@ -1,4 +1,4 @@
-<h1>Threat hunting with advanced KQL, Sentinel automation with Playbooks, AI-driven SOAR, MITRE ATT&CK and Threat Intelligence Integration</h1>
+<h1>Threat hunting with advanced KQL, Sentinel automation with Playbooks, AI-driven SOAR, Threat Intelligence Integration and MITRE ATT&CK coverage</h1>
 
 <h2>Project Objective</h2>
 
