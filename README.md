@@ -463,7 +463,7 @@ Copilot has pre built Microsoft and third party vendor agents which can setup in
 
 <img width="1916" height="882" alt="image" src="https://github.com/user-attachments/assets/f54c85ee-8b37-4353-a5c6-4efc164e5e83" />
 
-Security Alert Triage Agent, is the renamed version for Phishing Triage Agent.
+Microsoft Security Alert Triage Agent, is the renamed version for Phishing Triage Agent.
 
 
 
@@ -475,13 +475,54 @@ Security Alert Triage Agent, is the renamed version for Phishing Triage Agent.
 
 <h2>Threat Intelligence Integration and MITRE ATT&CK coverage</h2>
 
-- Initial Access
-- Execution
-- Persistence
-- Privilege Escalation
-- Defense Evasion
-- Discovery
-- Lateral Movement
+Designed and implemented real-time threat intelligence pipeline integrated with live external threat feed with indicators flowing into Sentinel and correlated against organization log data through analytic rules and visualize against the full MITRE ATT&CK framework to support threat hunting and incident investigation.
+
+<img width="3053" height="574" alt="Untitled" src="https://github.com/user-attachments/assets/1ed591c8-ee5f-428f-8963-11c8c556a704" />
+
+
+
+Created Alien Vault OTX account for threat intelligence community to consume directly TAXII data connector from Microsoft Sentinel.
+
+<img width="1915" height="884" alt="image" src="https://github.com/user-attachments/assets/f09bf0bb-f00a-4bf8-9856-dcd1a280402c" />
+
+
+Deploying threat intelligence content hub in Defender portal.
+
+<img width="1910" height="884" alt="image" src="https://github.com/user-attachments/assets/43f871a7-966e-4af9-bb38-f1eb6834b892" />
+
+<img width="1910" height="884" alt="image" src="https://github.com/user-attachments/assets/3eff4d29-7ef1-42e5-aad5-be098cc4c468" />
+
+<img width="1911" height="880" alt="image" src="https://github.com/user-attachments/assets/0fb1b6ab-f3da-4e43-be3d-93c4eddc5744" />
+
+
+Manually adding threat indicator from intel management to verify manual ingestion workflow used when intelligence arrives through non-automated channels. 
+
+
+<img width="1914" height="882" alt="image" src="https://github.com/user-attachments/assets/a1ee0c73-5c4c-484c-9d2f-02c40957d79a" />
+
+<img width="1912" height="886" alt="image" src="https://github.com/user-attachments/assets/919ae755-e822-42de-bec8-dc82770882aa" />
+
+<img width="1908" height="889" alt="image" src="https://github.com/user-attachments/assets/a2da4042-18d6-4ad9-ba46-ad22d7ba70ab" />
+
+
+
+<H2>Enabling TI map Analytic Rules for Azure activity and sign-in logs</H2>
+
+
+Every hour, Sentinel runs a scheduled KQL query that performs an inner join between the threat intel indicators table and a specific log source table. For the Azure activity rule, it joins against Azure subscription activity logs. So if any IP address in threat feed appears as the source of a management plane action in Azure environment, will get an alert. For the sign-in logs rule, it joins against Microsoft's Entra ID authentication logs. So if any threat indicator IP address attempts to authenticate to any identity in the tenant, will get an alert and an incident. several other TI map templates in the list for DNS logs, audit logs, security events, and common security log. 
+
+<img width="1912" height="884" alt="image" src="https://github.com/user-attachments/assets/1ef99165-d972-4c84-bbec-bf9706c4294e" />
+
+<img width="1909" height="883" alt="image" src="https://github.com/user-attachments/assets/ff32ff6e-1088-4502-b788-49b6c662a1ea" />
+
+<img width="1910" height="877" alt="image" src="https://github.com/user-attachments/assets/429d32b3-8298-4003-bf35-176420ee2112" />
+
+
+
+
+
+
+
 
 
 
