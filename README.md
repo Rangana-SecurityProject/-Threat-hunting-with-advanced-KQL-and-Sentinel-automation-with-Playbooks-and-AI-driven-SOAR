@@ -473,7 +473,7 @@ Microsoft Security Alert Triage Agent, is the renamed version for Phishing Triag
 
 
 
-<h2>Threat Intelligence Integration and MITRE ATT&CK coverage</h2>
+<h2>Threat Intelligence Integration</h2>
 
 Designed and implemented real-time threat intelligence pipeline integrated with live external threat feed with indicators flowing into Sentinel and correlated against organization log data through analytic rules and visualize against the full MITRE ATT&CK framework to support threat hunting and incident investigation.
 
