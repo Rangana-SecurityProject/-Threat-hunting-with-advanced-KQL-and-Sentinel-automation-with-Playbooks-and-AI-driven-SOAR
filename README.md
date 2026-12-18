@@ -569,7 +569,6 @@ Building a cloud-native threat hunting and incident response platform in Microso
     <li>Successful threat hunting depends on understanding both data sources and attacker behaviors.</li>
     <li>Well-designed KQL queries significantly improve investigation efficiency.</li>
     <li>Automation reduces analyst workload and accelerates incident response.</li>
-    <li>MITRE ATT&CK mapping helps translate technical detections into attacker techniques.</li>
     <li>Threat intelligence and contextual enrichment improve detection quality and prioritization.</li>
     <li>AI-driven security tools enhance analyst productivity but should complement, not replace, human validation and decision-making.</li>
 </ul>
@@ -602,11 +601,7 @@ While the project successfully demonstrates advanced threat hunting, incident re
         <strong>Expanded Security Copilot Capabilities</strong><br>
         Utilize Security Copilot Promptbooks, AI-driven investigation workflows, autonomous agents, and natural language analytics to further accelerate triage, incident investigation, and response activities.
     </li>
-    <li>
-        <strong>MITRE ATT&CK Coverage Dashboard</strong><br>
-        Build a dedicated dashboard to visualize detection coverage across MITRE ATT&CK tactics and techniques, enabling continuous improvement of security monitoring capabilities.
-    </li>
-    <li>
+       <li>
         <strong>User and Entity Behavior Analytics (UEBA)</strong><br>
         Implement advanced baselining techniques to establish normal user activity patterns and automatically detect suspicious deviations that may indicate compromised accounts or insider threats.
     </li>
